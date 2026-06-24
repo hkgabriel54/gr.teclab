@@ -1,0 +1,22 @@
+{
+  "OrderID": 100245,
+  "Address": "Av. Siempre Viva 742, Buenos Aires, Argentina",
+  "Status": "In Transit",
+  "Articles": [
+    {
+      "Name": "Notebook Dell Latitude",
+      "Quantity": 2,
+      "Dangerous": false
+    },
+    {
+      "Name": "Bateria de litio",
+      "Quantity": 5,
+      "Dangerous": true
+    },
+    {
+      "Name": "Mouse inalambrico",
+      "Quantity": 10,
+      "Dangerous": false
+    }
+  ]
+}
